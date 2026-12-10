@@ -1,0 +1,23 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Dados locais dos nós e certificados gerados
+/data/
+/deploy/certs/*.pem
+/deploy/certs/*.key
+/deploy/certs/*.crt
+/deploy/certs/*.csr
+
+# Resultados de experimentos pesados (versionar apenas os resumos)
+/chaos-tests/results/raw/
+
+# IDE / SO
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
