@@ -5,8 +5,6 @@
 [![gRPC](https://img.shields.io/badge/RPC-gRPC_%2B_mTLS-244C5A?style=flat-square&logo=google&logoColor=white)](https://grpc.io/)
 [![Storage Engine](https://img.shields.io/badge/Storage-LSM--Tree-334155?style=flat-square)](#)
 
-> Projeto desenvolvido no âmbito da disciplina de **Projeto e Implementação de Sistemas Distribuídos** — Bacharelado em Ciência da Computação (**UFRPE**).
-
 ---
 
 ## 🎯 Sobre o Projeto
