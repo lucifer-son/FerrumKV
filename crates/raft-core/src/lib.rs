@@ -1,12 +1,15 @@
 //! Núcleo determinístico do Raft: máquina de estados pura, sem I/O (ADR-0003).
 
 pub mod message;
+pub mod node;
+pub mod rng;
 pub mod types;
 
 pub use message::{
     Action, AppendEntries, AppendEntriesReply, Event, Message, Payload, RequestVote,
     RequestVoteReply,
 };
+pub use node::{Config, ConfigError, Node};
 pub use types::{LogIndex, NodeId, Role, Term};
 
 #[cfg(test)]
