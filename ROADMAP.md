@@ -1,8 +1,8 @@
 # Roadmap de Implementação — FerrumKV
 
-Legenda de esforço: **P** (poucas sessões), **M** (algumas sessões), **G** (muitas sessões). Datas não foram fixadas: dependem do prazo da disciplina (ver Pendências).
+Legenda de esforço: **P** (poucas sessões), **M** (algumas sessões), **G** (muitas sessões).
 
-Método de trabalho: mentoria passo a passo. Cada passo é proposto, executado pelo aluno, devolvido para conferência e só então o próximo é liberado. Ao fim de cada fase, gera-se um prompt de continuação para um novo chat (modelo em [docs/prompts](docs/prompts/)).
+Método de trabalho: mentoria passo a passo. Cada passo é proposto e executado, devolvido para conferência e só então o próximo é liberado.
 
 ## Cronograma proposto (13 semanas: 10/12/2026 a ~10/03/2027)
 
@@ -19,7 +19,7 @@ Método de trabalho: mentoria passo a passo. Cada passo é proposto, executado p
 | 8 | 1,5 sem | Caos e experimentos |
 | 9 | 1 sem | Relatório (iniciar rascunho antes) |
 
-A soma passa de 13 semanas (≈14,5), então o plano é **apertado**. Cortes previstos, nesta ordem, se atrasar: Fase Extra (console), Pre-Vote (RF02.6), compactação em níveis (manter só a simples), E1 com menos combinações. Dezembro e janeiro têm feriados e recesso: confirmar horas semanais disponíveis.
+A soma passa de 13 semanas (≈14,5), então o plano é **apertado**. Cortes previstos, nesta ordem, se atrasar: Fase Extra (console), Pre-Vote (RF02.6), compactação em níveis (manter só a simples), E1 com menos combinações. Confirmar horas semanais disponíveis.
 
 ## Princípios
 
@@ -43,6 +43,7 @@ A soma passa de 13 semanas (≈14,5), então o plano é **apertado**. Cortes pre
 **Conceitos:** workspace Cargo, crates, testes em Rust, WSL2.
 **Aceite:** `cargo test --workspace` verde localmente e no CI; checklist do ambiente preenchido.
 **Pendências cobertas:** P-03.
+**Status:** concluída em 10/12/2026 (workspace no commit `8270db4`, CI verde no commit `ae4fd50`).
 
 ## Fase 1 — `raft-core`: eleição de líder (M)
 
@@ -131,7 +132,7 @@ Só se sobrar tempo. Ver [docs/frontend](docs/frontend/console-admin.md) e ADR-0
 | :--- | :--- | :--- | :--- |
 | P-01 | ~~Prazo~~ **Resolvido:** 3 meses a partir de 10/12/2026 (término aproximado em 10/03/2027). Formato de entrega (relatório, apresentação, código) ainda a confirmar | Rafael | Ver cronograma |
 | P-02 | **Decidido:** licença acadêmica (texto em `LICENSE`, rascunho a revisar antes de publicar) | Rafael | Publicação no GitHub |
-| P-03 | `tc netem`/`iptables` disponíveis no WSL2 do aluno? | Fase 0 | Pode exigir alternativa (ex.: proxy de falhas) |
+| P-03 | ~~`tc netem`/`iptables` disponíveis no WSL2 do aluno?~~ **Resolvido (10/12/2026):** ambos funcionam em contêiner com `NET_ADMIN` (ver `docs/dev/ambiente-wsl.md`); a partição será simulada com `DROP` na cadeia `INPUT` do destino | Fase 0 | Nenhum; alternativa de proxy de falhas dispensada |
 | P-04 | **Resolvido: compactação do LSM entra no escopo** (RF03.5 passa a "deve") | Rafael | Esforço da Fase 3 |
 | P-05 | Console web será feito? (ADR-0012) | Rafael | Fase Extra |
 | P-06 | Mudança de membros do cluster fica fora de escopo (cluster estático)? Proposta: sim | Rafael | Simplifica Fases 2 e 7 |
